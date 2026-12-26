@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:26:19.729Z",
+  "updatedAt": "2026-12-26T13:35:44.712Z",
   "source": "GitHub Actions automático. Total de marcadores aplicados en esta ejecución: 15",
   "logs": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "ok": false,
-      "msg": "OpenWorldCup2026 GitHub falló: HTTP 404 - https://raw.githubusercontent.com/rezarahiminia/worldcup2026/main/football.matches.json?ts=1798266379689"
+      "msg": "OpenWorldCup2026 GitHub falló: HTTP 404 - https://raw.githubusercontent.com/rezarahiminia/worldcup2026/main/football.matches.json?ts=1798292144591"
     }
   ],
   "matches": {
